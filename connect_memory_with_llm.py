@@ -1,76 +1,42 @@
-import os
-import sys
-sys.stdout.reconfigure(encoding='utf-8')
-from dotenv import load_dotenv, find_dotenv
-
-from langchain_huggingface import HuggingFaceEndpoint, HuggingFaceEmbeddings
-from langchain_core.prompts import PromptTemplate
-from langchain_community.vectorstores import FAISS
-
-load_dotenv(find_dotenv())
-
-# =========================
-# STEP 1: LOCAL LLM (NO API)
-# =========================
-
-def load_llm():
-    # We no longer need LangChain's LLM wrapper because of HF provider task mismatches
-    pass
-
-# =========================
-# STEP 2: PROMPT
-# =========================
-
-CUSTOM_PROMPT_TEMPLATE = """
-Use the context below to answer the question.
-
-If you don't know, say "I don't know".
-
-Context: {context}
-Question: {question}
-
-Answer:
+"""
+CLI runner for Helix Medical AI using the Advanced Hybrid + Re-ranking RAG engine.
+Usage:
+    python connect_memory_with_llm.py "What are the essentials of diagnosis for acute coronary syndrome?"
 """
 
-def set_custom_prompt():
-    return PromptTemplate(
-        template=CUSTOM_PROMPT_TEMPLATE,
-        input_variables=["context", "question"]
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
+
+from rag_engine import AdvancedMedicalRetriever, get_api_status, run_rag_query
+
+
+def main() -> None:
+    status = get_api_status()
+    if not status.get("GROQ_API_KEY"):
+        print("Error: GROQ_API_KEY is missing. Please add it to your .env file.")
+        sys.exit(1)
+
+    if len(sys.argv) > 1:
+        user_query = " ".join(sys.argv[1:])
+    else:
+        user_query = input("Write Query Here: ")
+
+    retriever = AdvancedMedicalRetriever(use_reranker=True)
+    result = run_rag_query(
+        retriever=retriever,
+        query=user_query,
+        mode="advanced",
+        persona="Doctor Mode (Clinical, technical)",
+        top_k=5,
     )
 
-# =========================
-# STEP 3: LOAD VECTOR DB
-# =========================
+    print(f"\n[Mode: {result.mode} | Retrieval: {result.retrieval_latency_ms:.1f} ms | Rerank: {result.rerank_latency_ms:.1f} ms | Context Relevance: {result.context_relevance:.2%} | Groundedness: {result.groundedness_score:.2%}]")
+    print(f"\n🤖 Helix Medical AI:\n{result.answer}\n")
+    print("📚 Top Re-Ranked Sources:")
+    for c in result.chunks:
+        print(f"  #{c.final_rank} {c.source} (p. {c.page}) | Rerank={c.rerank_score} | Dense={c.dense_score} | BM25={c.bm25_score}")
 
-DB_FAISS_PATH = "vectorstore/db_faiss"
 
-embedding_model = HuggingFaceEmbeddings(
-    model_name="sentence-transformers/all-MiniLM-L6-v2"
-)
-
-db = FAISS.load_local(
-    DB_FAISS_PATH,
-    embedding_model,
-    allow_dangerous_deserialization=True
-)
-
-# =========================
-# STEP 4: RUN QUERY
-# =========================
-
-if len(sys.argv) > 1:
-    user_query = " ".join(sys.argv[1:])
-else:
-    user_query = input("Write Query Here: ")
-
-docs = db.similarity_search(user_query, k=3)
-context = "\n".join([doc.page_content for doc in docs])
-
-prompt = set_custom_prompt().format(context=context, question=user_query)
-
-# pyrefly: ignore [missing-import]
-from langchain_groq import ChatGroq
-llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0.5, api_key=os.environ.get("GROQ_API_KEY"))
-response = llm.invoke(prompt)
-
-print(f"\n🤖 Chatbot: {response.content}\n")
+if __name__ == "__main__":
+    main()

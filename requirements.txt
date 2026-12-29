@@ -7,4 +7,10 @@ langchain-groq
 langchain-google-genai
 faiss-cpu
 sentence-transformers
+rank-bm25
 groq
+gTTS
+plotly
+pandas
+numpy
+scikit-learn

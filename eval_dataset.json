@@ -1,0 +1,657 @@
+[
+  {
+    "id": "Q01",
+    "category": "Cardiology",
+    "question": "How is ACS classified and what are its main presenting clinical features?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      13,
+      14
+    ],
+    "primary_doc_ids": [
+      "74252796-9226-4882-a05e-00a10a89ad52",
+      "583e8098-4ab4-4424-9082-1a18d03ff53a",
+      "ba47a458-559e-40bc-af67-ce252e2bb612"
+    ],
+    "entry_doc_ids": [
+      "74252796-9226-4882-a05e-00a10a89ad52",
+      "33cdfb88-cbfc-4c93-b872-fbd0cb10dba9",
+      "24e4fe28-b916-4805-bba2-e5145a969ab0",
+      "583e8098-4ab4-4424-9082-1a18d03ff53a",
+      "9fdb1ea6-111e-4bcc-a0c8-fabc08d08756",
+      "ba47a458-559e-40bc-af67-ce252e2bb612",
+      "684b419a-e2bf-4e3b-b7ea-b8a48d7f3bda",
+      "688ed28a-4425-4b17-9433-2bf701b4592c"
+    ],
+    "key_facts": [
+      "st-segment elevation",
+      "unstable angina",
+      "chest pain",
+      "diaphoresis",
+      "shortness of breath"
+    ],
+    "reference_answer": "Acute Coronary Syndrome (ACS) is classified as ST-segment elevation myocardial infarction (STEMI/Q-wave MI), non-ST-segment elevation (non-Q-wave) MI, or unstable angina. Main features include prolonged (>30 minutes) chest pain with shortness of breath, nausea, left arm or neck pain, and diaphoresis (can be painless in diabetics)."
+  },
+  {
+    "id": "Q02",
+    "category": "Cardiology",
+    "question": "What are the established risk factors and classic characteristics of stable angina pectoris?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      16
+    ],
+    "primary_doc_ids": [
+      "c2a4372b-8fed-43cd-90ab-8ae066e1c4bc",
+      "7d360f27-821c-4f8a-8fe8-f8b65e8ccbba",
+      "d1ec6b6b-6c1f-43f8-bbbf-455c55c2a530",
+      "dad4b2bd-1cc1-4f15-a0d8-66002d8db026"
+    ],
+    "entry_doc_ids": [
+      "c2a4372b-8fed-43cd-90ab-8ae066e1c4bc",
+      "7d360f27-821c-4f8a-8fe8-f8b65e8ccbba",
+      "d1ec6b6b-6c1f-43f8-bbbf-455c55c2a530",
+      "0fcae583-c88a-44ef-915d-c6cccdb59bd2",
+      "dad4b2bd-1cc1-4f15-a0d8-66002d8db026"
+    ],
+    "key_facts": [
+      "atherosclerotic",
+      "smoking",
+      "diabetes mellitus",
+      "hypertension",
+      "exertion",
+      "rest"
+    ],
+    "reference_answer": "Angina pectoris is generally caused by atherosclerotic coronary artery disease with risk factors including cigarette smoking, diabetes mellitus, hypertension, hypercholesterolemia, and family history. Stable angina presents as predictable pressure-like episodic precordial chest discomfort precipitated by exertion or stress and relieved by rest or nitrates."
+  },
+  {
+    "id": "Q03",
+    "category": "Cardiology",
+    "question": "What causes constrictive pericarditis and how does it impair cardiac function?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      28
+    ],
+    "primary_doc_ids": [
+      "b9cf72c1-376e-418a-9224-b7dd21bdda8c"
+    ],
+    "entry_doc_ids": [
+      "b9cf72c1-376e-418a-9224-b7dd21bdda8c",
+      "2a5c4acf-b4be-4c56-b2c1-f1ca27f3bb12",
+      "32900f86-10de-4840-993a-94b33b664311",
+      "fa4e6fe5-cc9e-4bd1-a429-4d13bec1202b"
+    ],
+    "key_facts": [
+      "fibrotic pericardium",
+      "cardiac filling",
+      "cardiac output",
+      "tuberculosis",
+      "radiation"
+    ],
+    "reference_answer": "Constrictive pericarditis involves a thickened fibrotic pericardium that impairs cardiac filling and decreases cardiac output. It may follow tuberculosis, cardiac surgery, radiation therapy, or viral/infectious pericarditis."
+  },
+  {
+    "id": "Q04",
+    "category": "ENT / Otology",
+    "question": "What is the pathology and classic symptom syndrome of Endolymphatic Hydrops (Meniere syndrome)?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      548
+    ],
+    "primary_doc_ids": [
+      "3c5ce6cf-fa14-4cdd-be1f-785d2d36225e",
+      "a194a8f4-4f89-4697-95c3-f7cd39e04851"
+    ],
+    "entry_doc_ids": [
+      "3c5ce6cf-fa14-4cdd-be1f-785d2d36225e",
+      "a194a8f4-4f89-4697-95c3-f7cd39e04851",
+      "d3583f0a-8364-41c6-917c-9bd8d2b3103d"
+    ],
+    "key_facts": [
+      "endolymphatic",
+      "inner ear",
+      "vertigo",
+      "tinnitus",
+      "aural pressure"
+    ],
+    "reference_answer": "Endolymphatic hydrops (Meniere syndrome) features distention of the endolymphatic compartment of the inner ear of unknown etiology, presenting classically with episodic vertigo and nausea, aural pressure, tinnitus, and fluctuating hearing loss."
+  },
+  {
+    "id": "Q05",
+    "category": "Dermatology",
+    "question": "How does granuloma annulare present clinically and where are lesions commonly located?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      434
+    ],
+    "primary_doc_ids": [
+      "feac964a-f907-4230-b6b5-29f829fb1497",
+      "aa601af1-5c67-492a-87ea-be55120bcd78"
+    ],
+    "entry_doc_ids": [
+      "feac964a-f907-4230-b6b5-29f829fb1497",
+      "6c9b1d01-3bb6-458f-b50c-bb18f0f4cc4b",
+      "3db33167-7eb5-4112-a9c3-2e47f2f5c4e5",
+      "aa601af1-5c67-492a-87ea-be55120bcd78"
+    ],
+    "key_facts": [
+      "papules",
+      "annular plaques",
+      "central clearing",
+      "fingers",
+      "hands",
+      "feet"
+    ],
+    "reference_answer": "Granuloma annulare presents as skin-colored or red flat-topped asymptomatic papules spreading with central clearing to form annular plaques, with a predilection for the dorsum of fingers, hands, or feet, and elbows or ankles."
+  },
+  {
+    "id": "Q06",
+    "category": "Nephrology",
+    "question": "How should IgA nephropathy patients with proteinuria over 1 g/day or HTN be treated?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      353
+    ],
+    "primary_doc_ids": [
+      "4c568c99-2ca3-4332-a6f5-4a8b46f29673",
+      "c6230611-b08c-4115-9aa3-d744fd5e4039",
+      "c1bdd982-c84d-41f3-a80e-235ff5c5ffc6",
+      "78bef6dd-e851-4a15-9d05-204ed2a44771",
+      "db29a586-cd6d-4f93-af9b-1cd25acdee65"
+    ],
+    "entry_doc_ids": [
+      "4c568c99-2ca3-4332-a6f5-4a8b46f29673",
+      "c6230611-b08c-4115-9aa3-d744fd5e4039",
+      "c1bdd982-c84d-41f3-a80e-235ff5c5ffc6",
+      "78bef6dd-e851-4a15-9d05-204ed2a44771",
+      "db29a586-cd6d-4f93-af9b-1cd25acdee65"
+    ],
+    "key_facts": [
+      "proteinuria",
+      "ace inhibitors",
+      "hypertension",
+      "steroids",
+      "monitoring"
+    ],
+    "reference_answer": "In IgA nephropathy patients with proteinuria > 1 g/d or hypertension, treat with ACE inhibitors along with yearly monitoring of renal function; steroids, cytotoxic agents, and immunosuppressants are used in selected cases with preserved GFR."
+  },
+  {
+    "id": "Q07",
+    "category": "Psychiatry",
+    "question": "What are the diagnostic features of alcohol dependence including intoxication and withdrawal?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      393
+    ],
+    "primary_doc_ids": [
+      "1c67788b-e424-4b9f-b5f2-57b8bf7005c2",
+      "bdcdd6b5-a1aa-4113-9e89-1002c8c6bc94",
+      "2efac538-539b-4b32-be06-3f9ab6bb8a2e",
+      "1d088a0d-fbf9-4fba-a7db-ffc3c9c5212a"
+    ],
+    "entry_doc_ids": [
+      "1c67788b-e424-4b9f-b5f2-57b8bf7005c2",
+      "bdcdd6b5-a1aa-4113-9e89-1002c8c6bc94",
+      "2efac538-539b-4b32-be06-3f9ab6bb8a2e",
+      "1d088a0d-fbf9-4fba-a7db-ffc3c9c5212a"
+    ],
+    "key_facts": [
+      "mood lability",
+      "slurred speech",
+      "ataxia",
+      "withdrawal",
+      "tolerance"
+    ],
+    "reference_answer": "Alcohol dependence is characterized by intoxication (mood lability, impaired judgment, slurred speech, ataxia, memory deficits, coma), withdrawal symptoms when intake is interrupted, tolerance, alcohol-associated medical illnesses, and recurrent hazardous use."
+  },
+  {
+    "id": "Q08",
+    "category": "Hematology",
+    "question": "How is alpha-thalassemia trait diagnosed and what is its recommended treatment?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      123
+    ],
+    "primary_doc_ids": [
+      "3aff8c97-6829-4215-a92b-c9d7f392c22d",
+      "77835b3d-73d5-4b79-ab86-d6a3ee832892",
+      "0524069d-d58c-4100-843d-1ebbce227a31"
+    ],
+    "entry_doc_ids": [
+      "3aff8c97-6829-4215-a92b-c9d7f392c22d",
+      "77835b3d-73d5-4b79-ab86-d6a3ee832892",
+      "e067374c-7b25-4a9c-999d-e7698b2d40af",
+      "0524069d-d58c-4100-843d-1ebbce227a31"
+    ],
+    "key_facts": [
+      "two-gene deletion",
+      "hemoglobin",
+      "folic acid",
+      "iron"
+    ],
+    "reference_answer": "Alpha-thalassemia trait results from a two-gene deletion among four copies of the alpha-globin gene with normal HbA2/HbF and is a diagnosis of exclusion (definitive via gene mapping). Treatment consists of oral folic acid supplementation and avoiding medicinal iron."
+  },
+  {
+    "id": "Q09",
+    "category": "Hematology / Infectious",
+    "question": "How much more common is pneumococcal meningitis in sickle cell disease (SS) and what is advised?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      152
+    ],
+    "primary_doc_ids": [
+      "dc1aea82-fb41-42f2-ba05-96b846cb542b"
+    ],
+    "entry_doc_ids": [
+      "c9130e21-aa85-4865-9c08-24292d595f84",
+      "40826a28-436e-406c-9706-c6590cbb6353",
+      "d31ec1d3-23f7-4ab7-84b6-f9bad25e093f",
+      "dc1aea82-fb41-42f2-ba05-96b846cb542b"
+    ],
+    "key_facts": [
+      "200 times",
+      "vaccinate",
+      "sickle cell"
+    ],
+    "reference_answer": "Pneumococcal meningitis is 200 times as common in patients with sickle cell disease (SS), making pneumococcal vaccination essential."
+  },
+  {
+    "id": "Q10",
+    "category": "Gastroenterology / Surgery",
+    "question": "What is the curative surgical treatment of choice for pyloric stenosis and what must be corrected first?",
+    "source": "Current Essentials of Medicine(1)(1).pdf",
+    "target_pages": [
+      506
+    ],
+    "primary_doc_ids": [
+      "2ef1aa44-9f66-4e50-ac9f-9fc9a7d3acf5",
+      "226113d0-c529-4e06-906f-cd380c06d2dc",
+      "63063822-e597-47e0-af00-c239927afbb2"
+    ],
+    "entry_doc_ids": [
+      "2ef1aa44-9f66-4e50-ac9f-9fc9a7d3acf5",
+      "f50b7689-257e-40c3-9e20-c0f46c6a5062",
+      "226113d0-c529-4e06-906f-cd380c06d2dc",
+      "63063822-e597-47e0-af00-c239927afbb2"
+    ],
+    "key_facts": [
+      "ramstedt",
+      "pyloromyotomy",
+      "dehydration",
+      "electrolyte",
+      "alkalosis"
+    ],
+    "reference_answer": "Ramstedt pyloromyotomy is the curative surgical treatment of choice for pyloric stenosis; dehydration and electrolyte abnormalities (metabolic alkalosis) must be corrected before surgery."
+  },
+  {
+    "id": "Q11",
+    "category": "Hepatobiliary",
+    "question": "What is cholangitis and which anatomical structures does it affect?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      161,
+      162
+    ],
+    "primary_doc_ids": [
+      "dbb0af4b-7894-4d5a-bd01-681e6298de41",
+      "674981b6-3b33-4f4f-8a3a-74e7806d5e58"
+    ],
+    "entry_doc_ids": [
+      "cd7382a6-5075-4fa4-bc54-078889c045fe",
+      "277e608a-4d97-4219-97bf-5e7a949af1b6",
+      "11b20417-54e4-4c3f-b2e8-332426280f92",
+      "f21af4c4-ca4a-4a6f-a807-c75c35e10a5f",
+      "a2ed5b0c-9b1e-4b36-91ed-58dad5a3bdf0",
+      "af107cb8-b703-4fb5-a954-77c77c902fa8",
+      "dbb0af4b-7894-4d5a-bd01-681e6298de41",
+      "c7cc1f7e-5a7c-4516-86f0-fd0fdf6a70d8",
+      "4eff6bc6-e567-4dd1-8d37-5be546bdf1a6",
+      "979e3573-c4d2-4348-81e3-f9b2c2a4b550",
+      "bd3fe403-5e53-42ba-a29a-73d279d13ec3",
+      "674981b6-3b33-4f4f-8a3a-74e7806d5e58",
+      "08b28ca7-d5b7-486b-8bd3-e3d846b77d87",
+      "b4e6af0f-1c48-48e1-b0c8-89a22caca65c",
+      "8425530e-1b63-473b-a404-e21e75908459",
+      "b2edf171-3ea9-4e0c-838c-8707c522c46d",
+      "704b1ad0-8a6e-4323-92f1-a19799589bfd",
+      "1a2beae4-915e-4ec2-ac56-ca084e960b1d",
+      "f50c42e9-b87d-445d-b0f7-8df868553a44",
+      "e9bda25e-78c6-420a-9d43-522c7342a015"
+    ],
+    "key_facts": [
+      "inflammation",
+      "bile ducts",
+      "liver",
+      "gallbladder"
+    ],
+    "reference_answer": "Cholangitis is inflammation of the bile ducts, which carry bile from the liver to the gallbladder and intestine."
+  },
+  {
+    "id": "Q12",
+    "category": "Orthopedics / Pediatrics",
+    "question": "What is clubfoot (talipes) and what are its four anatomical variations?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      210,
+      211
+    ],
+    "primary_doc_ids": [
+      "8f994b6a-b81d-459c-8c2a-e0c1d9d0dec2"
+    ],
+    "entry_doc_ids": [
+      "abcb6324-680e-432a-af83-6fb1b1eae423",
+      "ea675713-536b-4dc7-9e07-71e701517de7",
+      "8f994b6a-b81d-459c-8c2a-e0c1d9d0dec2",
+      "52e685c0-b5cf-4641-ae74-c9da1fd504b5",
+      "8604cb38-6195-4e30-a78d-10f1541521a8",
+      "c05e84a4-0ed5-461e-8ed3-5599684643f6",
+      "01016b29-6eb4-4ac4-88f9-a6a043c7756a",
+      "46a2f1de-35a8-4f76-8acb-f3845739d839",
+      "6b4fd7ca-285e-4bf0-9f15-c2b9d1feab27",
+      "84eef59c-74af-456f-bc97-457691e41282",
+      "1eed9b80-44d0-4a84-83b9-e2d93ebbf570",
+      "07039fbf-a95f-4c22-accb-00de4b5f8cec",
+      "cd82f70f-89ff-452c-acbc-7d3ec408bb46",
+      "b75ace5b-2d79-4d62-912d-837f12f744d5",
+      "a3962c66-a7cf-4c60-bde3-bbb8d62c8c56",
+      "0713b5d2-e768-4941-a23f-00766a0790f8",
+      "8c535668-f692-4589-bc2b-714f3f5a376d"
+    ],
+    "key_facts": [
+      "talipes",
+      "talipes varus",
+      "talipes valgus",
+      "talipes equines",
+      "talipes calcaneus"
+    ],
+    "reference_answer": "Clubfoot (talipes) is a congenital condition in which one or both feet are twisted into an abnormal position at birth. Its four variations are talipes varus (most common), talipes valgus, talipes equines, and talipes calcaneus."
+  },
+  {
+    "id": "Q13",
+    "category": "Infectious Disease",
+    "question": "How is filariasis transmitted to humans and what organism causes it?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      715,
+      716
+    ],
+    "primary_doc_ids": [
+      "c4177592-42f1-4117-a8a3-b31e0d87ac5e"
+    ],
+    "entry_doc_ids": [
+      "4d3965f4-6c18-4cc3-a493-5adfc1bdfa46",
+      "c4177592-42f1-4117-a8a3-b31e0d87ac5e",
+      "3676ef83-0735-4dac-b556-24516600d9f9",
+      "1a48819e-a5fd-4375-9cc7-d454262130fc",
+      "ba5dd8dc-cd8b-4068-868b-08001171a020",
+      "7f0b8ede-a6a9-42cb-8933-8842c09f329f",
+      "39aeee47-67b6-4a21-861f-1a70eff70bb0",
+      "2d87d91d-12f5-4c2d-b89a-211d64894e8c",
+      "9a14841b-5b4a-4496-970c-b5b5cac734b3",
+      "e78c337b-a167-42d5-87a1-3640cb86b46d",
+      "97769493-eae3-4a08-8c97-d6025175ad98",
+      "b5fc0720-537c-4eaa-90ec-31900b7140c9",
+      "21607824-1a79-4483-ab7d-2a10e6725198",
+      "7ab9e961-f180-4b42-8871-f8c829d23f57",
+      "1fa7b76e-1b1c-41d0-9f8d-8603fbd1f59b",
+      "243594d7-e9de-4674-a659-dc20b5869832",
+      "0988a3fc-7407-410f-b270-9edc55ee467d",
+      "715c11a6-0a41-4bc5-946f-2bfcbc28bf2b",
+      "9d7f51f2-4929-4f8d-99e8-596074d4adb4",
+      "de869b5f-e0c2-4213-bf67-7ac6b3e25171",
+      "f75e0996-f6c9-4d91-8285-6a6113562ca3"
+    ],
+    "key_facts": [
+      "round worms",
+      "nematodes",
+      "larvae",
+      "mosquito bite"
+    ],
+    "reference_answer": "Filariasis is caused by thread-like parasitic round worms (nematodes) whose larvae are transmitted to humans through a mosquito bite."
+  },
+  {
+    "id": "Q14",
+    "category": "Neurology",
+    "question": "What is the difference between primary encephalitis and secondary encephalitis?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      564
+    ],
+    "primary_doc_ids": [
+      "2c460821-0f04-494d-8656-6531dc71b0ea"
+    ],
+    "entry_doc_ids": [
+      "2c460821-0f04-494d-8656-6531dc71b0ea",
+      "c8df4f04-2af4-4e4b-8334-e38c8e3bddd1",
+      "4347e047-6147-4bf8-97a1-6af2e3d4b310",
+      "5c4cc1dd-ded5-44a4-919d-dec33ec5c350",
+      "132123ca-e066-48ce-9089-48f37bd68351",
+      "8b3ea6a7-7a3b-4d1c-977d-308c379df258",
+      "c5032592-31da-459a-8404-e73a427c4a3c",
+      "21de8cb7-cb6a-4ec9-8e77-594042fc883b",
+      "cf27c19b-3e87-434f-8711-5f542ece2f6e",
+      "44622a61-4184-4d88-aad3-a55febc16536"
+    ],
+    "key_facts": [
+      "direct infection",
+      "post-infectious",
+      "immune reaction",
+      "virus"
+    ],
+    "reference_answer": "Primary encephalitis is caused by direct viral infection of the brain, whereas secondary encephalitis results from a post-infectious immune reaction to a viral infection elsewhere in the body (such as measles, chickenpox, mumps, or rubella)."
+  },
+  {
+    "id": "Q15",
+    "category": "Genetics / Rheumatology",
+    "question": "Which gene is mutated in Familial Mediterranean Fever and what protein does it encode?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      667
+    ],
+    "primary_doc_ids": [
+      "1c28e49d-1c09-44c0-a6e6-2f69a02c69f4",
+      "5ad01796-56ed-4e0a-8921-c9f15748a7ef",
+      "f2bb7057-b199-48a6-a086-4b0bf5cf62d0",
+      "9f79ea94-93ff-47e4-b195-614823d987b6",
+      "8cddcbc2-217c-4efc-babc-c731390088e3",
+      "1283163a-7794-4f93-a7b5-ebfe797917bf",
+      "f7630b2c-b0b7-48ea-b50e-e3f9aa57420e"
+    ],
+    "entry_doc_ids": [
+      "0bcc116a-0623-4aea-bb79-9435ad9614df",
+      "ed09fbcf-52a8-4fdc-92b6-6b074fb0aa18",
+      "c0ce7c4e-afdc-4534-b2d0-dbb433b2ff55",
+      "1c28e49d-1c09-44c0-a6e6-2f69a02c69f4",
+      "5ad01796-56ed-4e0a-8921-c9f15748a7ef",
+      "f2bb7057-b199-48a6-a086-4b0bf5cf62d0",
+      "9f79ea94-93ff-47e4-b195-614823d987b6",
+      "8cddcbc2-217c-4efc-babc-c731390088e3",
+      "1283163a-7794-4f93-a7b5-ebfe797917bf",
+      "f7630b2c-b0b7-48ea-b50e-e3f9aa57420e",
+      "8deb8a85-f067-4092-873b-1ee5e1d65337"
+    ],
+    "key_facts": [
+      "mefv",
+      "pyrin",
+      "recessive",
+      "fever"
+    ],
+    "reference_answer": "Familial Mediterranean Fever is caused by mutations in the MEFV gene, which encodes the protein pyrin (named for pyrexia/fever)."
+  },
+  {
+    "id": "Q16",
+    "category": "Ophthalmology",
+    "question": "What is YAG capsulotomy used for after cataract surgery and how does the procedure work?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      63
+    ],
+    "primary_doc_ids": [
+      "6ac1fb34-fbe5-44a9-8cab-77ced066aacf"
+    ],
+    "entry_doc_ids": [
+      "9b91cb4f-e882-424d-ac81-da795153fadb",
+      "7ce4510a-29c5-4f66-b72a-973765b39720",
+      "6ac1fb34-fbe5-44a9-8cab-77ced066aacf",
+      "66cfa869-03c2-45f7-a120-382033ce5acf",
+      "577e058b-24b9-40f1-b931-fb98d3a074db",
+      "5b08c85e-1150-4426-a20f-0f18836dc65c",
+      "5bc1dcc7-f42a-4d97-9903-89d09c9f30bc",
+      "9eae3331-387b-4747-af2c-6ae7d301fcd9",
+      "0ec8ff5e-bbc2-4227-a62b-622566a3fac8",
+      "7132bb34-7c30-4119-83d2-f77a1f113cd1"
+    ],
+    "key_facts": [
+      "cataract",
+      "yttrium aluminum garnet",
+      "laser",
+      "outpatient",
+      "no incision"
+    ],
+    "reference_answer": "YAG capsulotomy is a painless, incision-free outpatient laser procedure (using a yttrium aluminum garnet laser) used to treat secondary cataract clouding 1-2 years after cataract surgery by making a small opening in the back of the capsule."
+  },
+  {
+    "id": "Q17",
+    "category": "Endocrinology",
+    "question": "Why is the 24-hour free cortisol urine test ordered for diagnosing Cushing syndrome?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      360
+    ],
+    "primary_doc_ids": [
+      "4d19da6e-da36-41f9-9392-30b68981552d",
+      "b8f666a6-43a9-403b-9a2f-c030c7250a4a",
+      "c58870b6-7c38-4808-b09d-4f88d5f34141",
+      "3fd8ac6b-79df-498d-b2aa-12bd499870bd",
+      "621a2eb7-b944-447a-9b58-6aec6667ea6c",
+      "63a7c862-e8d4-4ff7-940c-330d19dacbd5",
+      "c8d9d13c-6ae9-41a1-9018-b176bd1dd86f"
+    ],
+    "entry_doc_ids": [
+      "4d19da6e-da36-41f9-9392-30b68981552d",
+      "b8f666a6-43a9-403b-9a2f-c030c7250a4a",
+      "2367086b-b69f-4fbf-b98f-ba4035b63624",
+      "cd77f924-a141-4a0e-bbef-aee648913c85",
+      "c58870b6-7c38-4808-b09d-4f88d5f34141",
+      "3fd8ac6b-79df-498d-b2aa-12bd499870bd",
+      "621a2eb7-b944-447a-9b58-6aec6667ea6c",
+      "63a7c862-e8d4-4ff7-940c-330d19dacbd5",
+      "e822cf25-3bbb-4969-b858-f94c8724f8b6",
+      "c8d9d13c-6ae9-41a1-9018-b176bd1dd86f"
+    ],
+    "key_facts": [
+      "most specific",
+      "cushing",
+      "24-hour",
+      "urine",
+      "cortisol"
+    ],
+    "reference_answer": "The 24-hour free cortisol test is the most specific diagnostic test for identifying Cushing syndrome by measuring excess cortisol excreted by the kidneys into urine collected over 24 hours."
+  },
+  {
+    "id": "Q18",
+    "category": "Neurology",
+    "question": "What causes vascular or multi-infarct dementia and what are its main symptoms?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      411
+    ],
+    "primary_doc_ids": [
+      "3c120de2-a6eb-4417-ae67-c5923c0c4f53",
+      "d268e2a3-07f6-493a-8e1a-4843ae9b3235",
+      "51ecd378-add5-47ce-9909-7e39a5336df8",
+      "b2be4f47-b0be-4eaa-b030-dbf8811585a0"
+    ],
+    "entry_doc_ids": [
+      "9a2bc16c-fed2-4c9e-982b-5294445f1b32",
+      "d3989bde-f440-4a30-89a5-f590a129e610",
+      "3c120de2-a6eb-4417-ae67-c5923c0c4f53",
+      "d268e2a3-07f6-493a-8e1a-4843ae9b3235",
+      "8d8d3260-d111-47b9-8a45-1a06c54d271b",
+      "b0069b2d-e936-444d-ac1b-b9e27dd44a01",
+      "eb50cee6-9565-4a4a-894e-9350a163af91",
+      "51ecd378-add5-47ce-9909-7e39a5336df8",
+      "b2be4f47-b0be-4eaa-b030-dbf8811585a0",
+      "79d26c0a-af28-41dd-ad6b-d5275a444049"
+    ],
+    "key_facts": [
+      "blood flow",
+      "small strokes",
+      "memory",
+      "reasoning",
+      "personality"
+    ],
+    "reference_answer": "Vascular or multi-infarct dementia is caused by decreased blood flow to the brain, most commonly from a series of small strokes, leading to impairments in memory, reasoning, planning, and personality."
+  },
+  {
+    "id": "Q19",
+    "category": "Pharmacology / Herbal",
+    "question": "Which patients should consult a physician before taking echinacea and when is it contraindicated in children?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      512
+    ],
+    "primary_doc_ids": [
+      "ea7fb9e5-7812-4921-aea9-fb48f377ee37",
+      "c5199f7d-7ef2-46fb-9b43-1ce8fdf446b1",
+      "def9ff25-3811-4e72-a35b-b0c23b4e7dd2",
+      "e19fa91f-44e9-4cc3-9ccc-6357fc17c91c",
+      "ccef4b3d-b12d-46e6-834c-2dc6d5bad80c",
+      "1885580c-a56d-41d4-9440-79472632db5a"
+    ],
+    "entry_doc_ids": [
+      "ea7fb9e5-7812-4921-aea9-fb48f377ee37",
+      "c5199f7d-7ef2-46fb-9b43-1ce8fdf446b1",
+      "af177fa7-6063-4761-bb4e-233ed6f782ac",
+      "72b09a97-38cb-4a8e-ae1a-d6057c601360",
+      "2172c579-abaf-456a-9a4b-46b57d786b4d",
+      "148c3196-5c86-43b2-b4cf-ec0b14d8e34e",
+      "def9ff25-3811-4e72-a35b-b0c23b4e7dd2",
+      "e19fa91f-44e9-4cc3-9ccc-6357fc17c91c",
+      "ccef4b3d-b12d-46e6-834c-2dc6d5bad80c",
+      "1885580c-a56d-41d4-9440-79472632db5a"
+    ],
+    "key_facts": [
+      "lupus",
+      "rheumatoid arthritis",
+      "tuberculosis",
+      "multiple sclerosis",
+      "children under two"
+    ],
+    "reference_answer": "Patients with autoimmune or systemic conditions such as systemic lupus erythematosus, rheumatoid arthritis, tuberculosis, leukemia, multiple sclerosis, or AIDS should consult a physician before using echinacea, and it should not be given to children under two years of age."
+  },
+  {
+    "id": "Q20",
+    "category": "Cardiology / Pharmacology",
+    "question": "From what plant are digitalis drugs derived and what cardiac conditions are they used to treat?",
+    "source": "The_GALE_ENCYCLOPEDIA_of_MEDICINE_SECOND .pdf",
+    "target_pages": [
+      460
+    ],
+    "primary_doc_ids": [
+      "fa2a0261-4ec5-4b3b-a550-917874dd576c",
+      "e0356702-e578-47b3-af72-c934d88a65e1",
+      "7a67e0d9-514b-43b9-a156-4acee3dbe954",
+      "b70d2a9f-fcf1-4924-aeb9-d503b64b1a7b",
+      "41547663-3c9a-49da-8c3d-5911c072775e",
+      "698f8d42-8871-4f03-9a1c-bedb175a25da",
+      "7170dde0-3297-4a2c-8ae7-96081c3afe51"
+    ],
+    "entry_doc_ids": [
+      "fa2a0261-4ec5-4b3b-a550-917874dd576c",
+      "e0356702-e578-47b3-af72-c934d88a65e1",
+      "294dfd86-59cd-4cc9-b3cf-2403d887aa7e",
+      "7a67e0d9-514b-43b9-a156-4acee3dbe954",
+      "b70d2a9f-fcf1-4924-aeb9-d503b64b1a7b",
+      "41547663-3c9a-49da-8c3d-5911c072775e",
+      "698f8d42-8871-4f03-9a1c-bedb175a25da",
+      "7170dde0-3297-4a2c-8ae7-96081c3afe51"
+    ],
+    "key_facts": [
+      "foxglove",
+      "digitalis purpurea",
+      "congestive heart failure",
+      "irregular heartbeat"
+    ],
+    "reference_answer": "Digitalis drugs are derived from the foxglove plant (Digitalis purpurea) and are used to stimulate the heart and treat congestive heart failure and irregular heartbeat."
+  }
+]

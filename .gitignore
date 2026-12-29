@@ -10,8 +10,8 @@ __pycache__/
 *$py.class
 *.egg-info/
 
-# Streamlit
-.streamlit/
+# Streamlit (keep config.toml tracked, ignore secrets)
+.streamlit/secrets.toml
 
 # OS Files
 .DS_Store
